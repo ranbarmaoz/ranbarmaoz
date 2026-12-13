@@ -1,12 +1,16 @@
 <div align="center">
 
-# Ran Bar Maoz
+# Ran Bar Maoz | רן בר מעוז
 
 ### Software Developer · Computer Science Educator · EdTech Specialist
 
 **Building practical software. Making technology accessible. Teaching through real projects.**
 
-[Explore my repositories](https://github.com/ranbarmaoz?tab=repositories) · [MindDrop](https://github.com/ranbarmaoz/MindDrop-Android) · [TipatMazal](https://tipatmazal.pages.dev/)
+Ran Bar-Maoz (רן בר מעוז) — GitHub developer portfolio: [@ranbarmaoz](https://github.com/ranbarmaoz).
+
+אני מפתח תוכנה, מורה למדעי המחשב ומומחה טכנו-פדגוגי. כאן מוצגים פרויקטי התוכנה שלי, ובהם MindDrop וטיפת מזל.
+
+[LinkedIn](https://www.linkedin.com/in/ran-bar-maoz) · [Explore my repositories](https://github.com/ranbarmaoz?tab=repositories) · [MindDrop](https://github.com/ranbarmaoz/MindDrop-Android) · [TipatMazal](https://tipatmazal.pages.dev/)
 
 </div>
 
