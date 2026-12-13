@@ -1,84 +1,61 @@
-<div align="center">
-
 # Ran Bar Maoz | רן בר מעוז
 
-### Software Developer · Computer Science Educator · EdTech Specialist
+**Software Developer · Computer Science Educator · Educational Technology**
 
-**Building practical software. Making technology accessible. Teaching through real projects.**
+I design and develop Android and web applications, with a focus on practical automation, data integration and decision-support systems. My work spans product definition, software architecture, implementation, testing and deployment, alongside computer science education.
 
-Ran Bar-Maoz (רן בר מעוז) — GitHub developer portfolio: [@ranbarmaoz](https://github.com/ranbarmaoz).
+[LinkedIn](https://www.linkedin.com/in/ran-bar-maoz) · [Repositories](https://github.com/ranbarmaoz?tab=repositories)
 
-אני מפתח תוכנה, מורה למדעי המחשב ומומחה טכנו-פדגוגי. כאן מוצגים פרויקטי התוכנה שלי, ובהם MindDrop וטיפת מזל.
+## Selected software projects
 
-[LinkedIn](https://www.linkedin.com/in/ran-bar-maoz) · [Explore my repositories](https://github.com/ranbarmaoz?tab=repositories) · [MindDrop](https://github.com/ranbarmaoz/MindDrop-Android) · [TipatMazal](https://tipatmazal.pages.dev/)
-
-</div>
-
----
-
-## Featured projects
-
-### 01 · MindDrop
+### MindDrop — Android productivity and reminder system
 
 <a href="https://github.com/ranbarmaoz/MindDrop-Android">
-  <img src="https://raw.githubusercontent.com/ranbarmaoz/MindDrop-Android/main/docs/assets/minddrop-banner.svg" alt="MindDrop — Less on your mind. More in your life." width="100%">
+  <img src="https://raw.githubusercontent.com/ranbarmaoz/MindDrop-Android/main/docs/assets/minddrop-banner.svg" alt="MindDrop" width="100%">
 </a>
 
-**A Hebrew-first Android task and reminder organizer.**
+Natural-language task capture, native Android alarms and local-first task management. The project addresses notification reliability, Hebrew language interaction, offline operation and user-controlled synchronization.
 
-Turns natural-language messages into actionable reminders, combining conversational capture, native alarms and local-first task management.
+**Stack:** Kotlin, Java, Android.
 
-`Kotlin` · `Java` · `Android` · `Local-first` · `AI-assisted development`
+[Repository and technical documentation](https://github.com/ranbarmaoz/MindDrop-Android) · [Android beta](https://is.gd/minddrop)
 
-[Source code and architecture](https://github.com/ranbarmaoz/MindDrop-Android) · [Android download](https://is.gd/minddrop)
+### TipatMazal (טיפת מזל) — Weather decision-support application
 
----
+A Hebrew-first web application for short outdoor activity planning. It combines weather radar observations, model forecasts, configurable decision rules and Web Push notifications. Key engineering challenges include data freshness, missing observations and uncertainty in short-range forecasting.
 
-### 02 · TipatMazal | טיפת מזל
+**Stack:** TypeScript, weather APIs, Supabase, server-side functions, Web Push.
 
-**Rain-aware outdoor activity planning.**
+[Live application](https://tipatmazal.pages.dev/) · Source archive in preparation.
 
-A Hebrew-first weather web app that helps users choose a 10-, 20- or 30-minute outdoor window using radar observations, model forecasts and configurable decision rules. Includes weather history and Web Push functionality.
+### MyTzadik — Web client
 
-`Web apps` · `TypeScript` · `Weather APIs` · `Supabase` · `Web Push`
+React-based web client with Hebrew content, location search, mapping, route-planning interfaces and structured reading tools. The repository documents the client-side implementation, including routing, reusable components and API integration.
 
-[Open the live application](https://tipatmazal.pages.dev/)
+**Stack:** JavaScript, React, CSS.
 
-*Source publication is pending completion of the repository and security review.*
+[Web client repository](https://github.com/ranbarmaoz/MyTzadikClientWeb)
 
----
+### ClassRadar — Educational technology
 
-### 03 · ClassRadar
+A project supporting teaching and classroom workflows. Developed in an educational organizational context; internal source code and data are not published here.
 
-**Education technology for teaching workflows.**
+**Focus:** Product design, educational workflows and AI-assisted development.
 
-An organizational EdTech project that brings product thinking and computer science education together. The source is subject to organizational permission; no student information or internal code is included here.
+## Technical focus
 
-`EdTech` · `Product design` · `AI-assisted development`
+| Domain | Technologies and practices |
+| --- | --- |
+| Mobile | Android, Kotlin, Java |
+| Web | JavaScript, TypeScript, React, CSS |
+| Backend and integration | Supabase, databases, REST APIs, server-side functions |
+| Engineering | Git, automated testing, debugging, deployment |
+| Education | Computer science instruction, learning design, educational technology |
 
----
+## Professional background
 
-## Engineering & product practice
+My work connects software development with computer science teaching and learning technology. I approach AI-assisted development as an engineering process: define requirements, examine the implementation, validate behaviour, test edge cases and maintain the resulting software.
 
-| Software development | Product and education |
-| :--- | :--- |
-| Android, Java and Kotlin | Requirements and product discovery |
-| TypeScript, web apps and API integration | User experience and iterative design |
-| Databases, Supabase and server-side functions | Computer science instruction |
-| Git, testing and deployment | Learning design and educational technology |
+**עברית:** רן בר מעוז (Ran Bar-Maoz), מפתח תוכנה, מורה למדעי המחשב ומומחה טכנו-פדגוגי. תיק העבודות כולל פיתוח אפליקציות Android ואתרי אינטרנט, שילוב ממשקי API ומערכות תומכות החלטה.
 
-## How I work
-
-**Problem → Requirements → Prototype → Code → Test → Iterate**
-
-AI is a development partner, not a substitute for understanding algorithms, architecture, security or user needs.
-
-I use real-world software projects to connect classroom concepts such as conditions, arrays, loops and debugging with practical engineering decisions.
-
----
-
-<div align="center">
-
-**Curious about the code?** [Browse my public repositories](https://github.com/ranbarmaoz?tab=repositories)
-
-</div>
+[View all public repositories](https://github.com/ranbarmaoz?tab=repositories)
