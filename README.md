@@ -6,7 +6,7 @@ My work combines software engineering, artificial intelligence, computer science
 
 This profile presents a selection of my software projects. Other work is maintained privately. For further information or access to selected projects, please contact me directly, subject to applicable permissions.
 
-[LinkedIn](https://www.linkedin.com/in/ran-bar-maoz/) · [Public repositories](https://github.com/ranbarmaoz?tab=repositories) · [Academic teaching profile](https://campus.gov.il/lecturers/ran-bar-maoz/)
+[Personal portfolio](https://ranbarmaoz.github.io/) · [LinkedIn](https://www.linkedin.com/in/ran-bar-maoz/) · [Public repositories](https://github.com/ranbarmaoz?tab=repositories) · [Academic teaching profile](https://campus.gov.il/lecturers/ran-bar-maoz/)
 
 ## Selected projects
 
