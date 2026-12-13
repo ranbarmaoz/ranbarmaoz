@@ -1,61 +1,65 @@
 # Ran Bar Maoz | רן בר מעוז
 
-**Software Developer · Computer Science Educator · Educational Technology**
+**Software Engineer · Computer Science Lecturer · Project Manager at the Cyber Education Center · Techno-Pedagogical Specialist**
 
-I design and develop Android and web applications, with a focus on practical automation, data integration and decision-support systems. My work spans product definition, software architecture, implementation, testing and deployment, alongside computer science education.
+My work combines software engineering, artificial intelligence, computer science education and product development. I focus on intelligent automation, data integration and decision-support systems, from defining requirements and architecture to implementation, testing and deployment.
 
-[LinkedIn](https://www.linkedin.com/in/ran-bar-maoz) · [Repositories](https://github.com/ranbarmaoz?tab=repositories)
+This profile presents a selection of my software projects. Other work is maintained privately. For further information or access to selected projects, please contact me directly, subject to applicable permissions.
 
-## Selected software projects
+[LinkedIn](https://www.linkedin.com/in/ran-bar-maoz/) · [Public repositories](https://github.com/ranbarmaoz?tab=repositories) · [Academic teaching profile](https://campus.gov.il/lecturers/ran-bar-maoz/)
 
-### MindDrop — Android productivity and reminder system
+## Selected projects
 
-<a href="https://github.com/ranbarmaoz/MindDrop-Android">
-  <img src="https://raw.githubusercontent.com/ranbarmaoz/MindDrop-Android/main/docs/assets/minddrop-banner.svg" alt="MindDrop" width="100%">
-</a>
+### 01 / MindDrop — Android productivity and reminder system
 
-Natural-language task capture, native Android alarms and local-first task management. The project addresses notification reliability, Hebrew language interaction, offline operation and user-controlled synchronization.
+<a href="https://github.com/ranbarmaoz/MindDrop-Android"><img src="https://raw.githubusercontent.com/ranbarmaoz/MindDrop-Android/main/docs/assets/minddrop-banner.svg" alt="MindDrop" width="100%"></a>
 
-**Stack:** Kotlin, Java, Android.
+Natural-language task capture, native Android alarms and local-first task management. Engineering challenges include reliable scheduling, Hebrew language processing, offline behaviour and user-controlled synchronization.
 
-[Repository and technical documentation](https://github.com/ranbarmaoz/MindDrop-Android) · [Android beta](https://is.gd/minddrop)
+**Stack:** Kotlin · Java · Android
 
-### TipatMazal (טיפת מזל) — Weather decision-support application
+[Source code and technical documentation](https://github.com/ranbarmaoz/MindDrop-Android) · [Android beta](https://is.gd/minddrop)
 
-A Hebrew-first web application for short outdoor activity planning. It combines weather radar observations, model forecasts, configurable decision rules and Web Push notifications. Key engineering challenges include data freshness, missing observations and uncertainty in short-range forecasting.
+### 02 / ClassRadar — Predictive Educational Intelligence
 
-**Stack:** TypeScript, weather APIs, Supabase, server-side functions, Web Push.
+An AI-assisted educational intelligence platform designed to shift educational management from reactive intervention to proactive support.
+
+Beyond monitoring teaching and student learning, ClassRadar is designed to identify emerging trends across teaching practices and student performance, detect early signs of difficulty and surface actionable alerts. Educators can recognize potential learning challenges before they escalate; educational managers can identify teaching leaders who may need support before those leaders actively request assistance.
+
+**Focus:** Early-warning analytics · AI-assisted trend detection · Educational decision support
+
+Organizational project. Internal source code and educational data are not publicly available here.
+
+### 03 / TipatMazal (טיפת מזל) — Weather intelligence and decision support
+
+A Hebrew-first web application for planning short outdoor activities, combining radar observations, meteorological forecasts and configurable decision rules. The system addresses uncertainty, observation freshness, missing data, rolling radar history and Web Push notifications.
+
+**Stack:** TypeScript · Weather APIs · Supabase · Server-side functions · Web Push
 
 [Live application](https://tipatmazal.pages.dev/) · Source archive in preparation.
 
-### MyTzadik — Web client
+### 04 / MyTzadik — Location-based web client
 
-React-based web client with Hebrew content, location search, mapping, route-planning interfaces and structured reading tools. The repository documents the client-side implementation, including routing, reusable components and API integration.
+A React-based application integrating location search, interactive mapping, route-planning interfaces and external data services.
 
-**Stack:** JavaScript, React, CSS.
+**Stack:** JavaScript · React · CSS
 
 [Web client repository](https://github.com/ranbarmaoz/MyTzadikClientWeb)
 
-### ClassRadar — Educational technology
+## Engineering practice
 
-A project supporting teaching and classroom workflows. Developed in an educational organizational context; internal source code and data are not published here.
-
-**Focus:** Product design, educational workflows and AI-assisted development.
-
-## Technical focus
-
-| Domain | Technologies and practices |
+| Domain | Technologies and focus |
 | --- | --- |
 | Mobile | Android, Kotlin, Java |
 | Web | JavaScript, TypeScript, React, CSS |
-| Backend and integration | Supabase, databases, REST APIs, server-side functions |
+| Data and integration | Supabase, REST APIs, databases, server-side functions |
 | Engineering | Git, automated testing, debugging, deployment |
-| Education | Computer science instruction, learning design, educational technology |
+| Cyber education | Computer science instruction, cybersecurity education, learning design |
 
 ## Professional background
 
-My work connects software development with computer science teaching and learning technology. I approach AI-assisted development as an engineering process: define requirements, examine the implementation, validate behaviour, test edge cases and maintain the resulting software.
+My work in cyber education and computer science instruction informs how I design software: requirements, architecture, implementation, validation and maintainability. I use AI-assisted development alongside code review, testing and engineering judgment.
 
-**עברית:** רן בר מעוז (Ran Bar-Maoz), מפתח תוכנה, מורה למדעי המחשב ומומחה טכנו-פדגוגי. תיק העבודות כולל פיתוח אפליקציות Android ואתרי אינטרנט, שילוב ממשקי API ומערכות תומכות החלטה.
+**רן בר מעוז (Ran Bar-Maoz)** - מהנדס תוכנה, מרצה למדעי המחשב, מנהל פרויקטים במרכז לחינוך סייבר ומומחה טכנו-פדגוגי. פרופיל GitHub זה מרכז פרויקטים נבחרים בפיתוח תוכנה, מערכות תומכות החלטה וטכנולוגיות חינוך.
 
-[View all public repositories](https://github.com/ranbarmaoz?tab=repositories)
+[Contact via LinkedIn](https://www.linkedin.com/in/ran-bar-maoz/)
