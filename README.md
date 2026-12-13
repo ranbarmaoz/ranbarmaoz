@@ -1,6 +1,8 @@
 # Ran Bar Maoz | רן בר מעוז
 
-**Software Engineer · Computer Science Lecturer · Project Manager at the Cyber Education Center · Techno-Pedagogical Specialist**
+**Software Engineer & Product Builder** — I design, build and ship Android and web products.
+
+<sub>Also a computer science lecturer and project manager at the Cyber Education Center.</sub>
 
 My work combines software engineering, artificial intelligence, computer science education and product development. I focus on intelligent automation, data integration and decision-support systems, from defining requirements and architecture to implementation, testing and deployment.
 
@@ -36,7 +38,7 @@ A Hebrew-first web application for planning short outdoor activities, combining 
 
 **Stack:** TypeScript · Weather APIs · Supabase · Server-side functions · Web Push
 
-[Live application](https://tipatmazal.pages.dev/) · Source archive in preparation.
+[Live application](https://tipatmazal.pages.dev/) · [Project page](https://ranbarmaoz.github.io/tipatmazal/)
 
 ### 04 / MyTzadik — Location-based web client
 
@@ -60,6 +62,6 @@ A React-based application integrating location search, interactive mapping, rout
 
 My work in cyber education and computer science instruction informs how I design software: requirements, architecture, implementation, validation and maintainability. I use AI-assisted development alongside code review, testing and engineering judgment.
 
-**רן בר מעוז (Ran Bar-Maoz)** - מהנדס תוכנה, מרצה למדעי המחשב, מנהל פרויקטים במרכז לחינוך סייבר ומומחה טכנו-פדגוגי. פרופיל GitHub זה מרכז פרויקטים נבחרים בפיתוח תוכנה, מערכות תומכות החלטה וטכנולוגיות חינוך.
+**רן בר מעוז (Ran Bar-Maoz)** - מהנדס תוכנה ובונה מוצרים: מתכנן, מפתח ומשיק אפליקציות Android ו-Web. בנוסף מרצה למדעי המחשב ומנהל פרויקטים במרכז לחינוך סייבר. פרופיל GitHub זה מרכז פרויקטים נבחרים בפיתוח תוכנה, מערכות תומכות החלטה וטכנולוגיות חינוך.
 
 [Contact via LinkedIn](https://www.linkedin.com/in/ran-bar-maoz/)
