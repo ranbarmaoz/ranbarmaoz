@@ -20,7 +20,7 @@ Natural-language task capture, native Android alarms and local-first task manage
 
 **Stack:** Kotlin · Java · Android
 
-[Source code and technical documentation](https://github.com/ranbarmaoz/MindDrop-Android) · [Android beta](https://is.gd/minddrop)
+[Source code and technical documentation](https://github.com/ranbarmaoz/MindDrop-Android) · [Project page](https://ranbarmaoz.github.io/projects/minddrop.html) · [Android beta](https://is.gd/minddrop)
 
 ### 02 / ClassRadar — Predictive Educational Intelligence
 
@@ -30,7 +30,7 @@ Beyond monitoring teaching and student learning, ClassRadar is designed to ident
 
 **Focus:** Early-warning analytics · AI-assisted trend detection · Educational decision support
 
-Organizational project. Internal source code and educational data are not publicly available here.
+Organizational project. Internal source code and educational data are not publicly available here. [Project page with screenshots](https://ranbarmaoz.github.io/projects/classradar.html)
 
 ### 03 / TipatMazal (טיפת מזל) — Weather intelligence and decision support
 
@@ -38,7 +38,7 @@ A Hebrew-first web application for planning short outdoor activities, combining 
 
 **Stack:** TypeScript · Weather APIs · Supabase · Server-side functions · Web Push
 
-[Live application](https://tipatmazal.pages.dev/) · [Project page](https://ranbarmaoz.github.io/tipatmazal/)
+[Live application](https://tipatmazal.pages.dev/) · [Source code](https://github.com/ranbarmaoz/TipatMazal) · [Project page](https://ranbarmaoz.github.io/projects/tipatmazal.html)
 
 ### 04 / MyTzadik — Location-based web client
 
@@ -46,7 +46,7 @@ A React-based application integrating location search, interactive mapping, rout
 
 **Stack:** JavaScript · React · CSS
 
-[Web client repository](https://github.com/ranbarmaoz/MyTzadikClientWeb)
+[Web client repository](https://github.com/ranbarmaoz/MyTzadikClientWeb) · [Project page](https://ranbarmaoz.github.io/projects/mytzadik.html)
 
 ## Engineering practice
 
