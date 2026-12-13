@@ -1,32 +1,80 @@
+<div align="center">
+
 # Ran Bar Maoz
 
-**Software developer · Computer science educator · Learning technology specialist**
+### Software Developer · Computer Science Educator · EdTech Specialist
 
-I build practical digital products around real-world needs, combining software development, product thinking, AI-assisted engineering and computer science education.
+**Building practical software. Making technology accessible. Teaching through real projects.**
+
+[Explore my repositories](https://github.com/ranbarmaoz?tab=repositories) · [MindDrop](https://github.com/ranbarmaoz/MindDrop-Android) · [TipatMazal](https://tipatmazal.pages.dev/)
+
+</div>
+
+---
 
 ## Featured projects
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| **MindDrop** | Hebrew-first Android task and reminder organizer, with conversational capture and native alarms. | [Source code](https://github.com/ranbarmaoz/MindDrop-Android) |
-| **TipatMazal · טיפת מזל** | Hebrew web app for short outdoor activity planning, combining rain radar, weather forecasts and configurable decision rules. | [Live website](https://tipatmazal.pages.dev/) · Source publication pending |
-| **ClassRadar** | Education technology project designed to support teaching workflows. | Organizational project; source publication subject to permission |
+### 01 · MindDrop
 
-## Areas of practice
+<a href="https://github.com/ranbarmaoz/MindDrop-Android">
+  <img src="https://raw.githubusercontent.com/ranbarmaoz/MindDrop-Android/main/docs/assets/minddrop-banner.svg" alt="MindDrop — Less on your mind. More in your life." width="100%">
+</a>
 
-- AI-assisted software development and iterative product design
-- Android development, Java and Kotlin
-- Web applications, TypeScript and API integration
-- Supabase, databases and server-side functions
-- Git, version control, testing and deployment
-- Computer science teaching and technology-enhanced learning
+**A Hebrew-first Android task and reminder organizer.**
 
-## My approach
+Turns natural-language messages into actionable reminders, combining conversational capture, native alarms and local-first task management.
 
-Start with a real user problem, define the requirements, prototype, test edge cases, investigate bugs and iterate. AI is a development partner, not a replacement for understanding algorithms, architecture, security or the needs of the people using the product.
+`Kotlin` · `Java` · `Android` · `Local-first` · `AI-assisted development`
 
-## Education
+[Source code and architecture](https://github.com/ranbarmaoz/MindDrop-Android) · [Android download](https://is.gd/minddrop)
 
-I connect classroom concepts — conditions, loops, arrays, algorithms and debugging — with working software projects, so students can see how computer science becomes a useful product.
+---
 
-[Explore my public repositories](https://github.com/ranbarmaoz?tab=repositories)
+### 02 · TipatMazal | טיפת מזל
+
+**Rain-aware outdoor activity planning.**
+
+A Hebrew-first weather web app that helps users choose a 10-, 20- or 30-minute outdoor window using radar observations, model forecasts and configurable decision rules. Includes weather history and Web Push functionality.
+
+`Web apps` · `TypeScript` · `Weather APIs` · `Supabase` · `Web Push`
+
+[Open the live application](https://tipatmazal.pages.dev/)
+
+*Source publication is pending completion of the repository and security review.*
+
+---
+
+### 03 · ClassRadar
+
+**Education technology for teaching workflows.**
+
+An organizational EdTech project that brings product thinking and computer science education together. The source is subject to organizational permission; no student information or internal code is included here.
+
+`EdTech` · `Product design` · `AI-assisted development`
+
+---
+
+## Engineering & product practice
+
+| Software development | Product and education |
+| :--- | :--- |
+| Android, Java and Kotlin | Requirements and product discovery |
+| TypeScript, web apps and API integration | User experience and iterative design |
+| Databases, Supabase and server-side functions | Computer science instruction |
+| Git, testing and deployment | Learning design and educational technology |
+
+## How I work
+
+**Problem → Requirements → Prototype → Code → Test → Iterate**
+
+AI is a development partner, not a substitute for understanding algorithms, architecture, security or user needs.
+
+I use real-world software projects to connect classroom concepts such as conditions, arrays, loops and debugging with practical engineering decisions.
+
+---
+
+<div align="center">
+
+**Curious about the code?** [Browse my public repositories](https://github.com/ranbarmaoz?tab=repositories)
+
+</div>
