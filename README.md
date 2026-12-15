@@ -40,11 +40,11 @@ A Hebrew-first web application for planning short outdoor activities, combining 
 
 [Live application](https://tipatmazal.pages.dev/) · [Source code](https://github.com/ranbarmaoz/TipatMazal) · [Project page](https://ranbarmaoz.github.io/projects/tipatmazal.html)
 
-### 04 / MyTzadik — Location-based web client
+### 04 / MyTzadik — Location-based web app (team project)
 
-A React-based application integrating location search, interactive mapping, route-planning interfaces and external data services.
+A React web app for finding nearby sites, planning multi-stop routes and reading Tehilim, with an AI chat assistant, accounts and visit history. The contact flow was redesigned after a user focus group showed the old `mailto:` flow lost messages.
 
-**Stack:** JavaScript · React · CSS
+**Stack:** React 19 · React Router · Preact Signals · Google Maps · OpenStreetMap Nominatim · JWT · REST API
 
 [Web client repository](https://github.com/ranbarmaoz/MyTzadikClientWeb) · [Project page](https://ranbarmaoz.github.io/projects/mytzadik.html)
 
