@@ -14,13 +14,13 @@ This profile presents a selection of my software projects. Other work is maintai
 
 ### 01 / MindDrop — Android productivity and reminder system
 
-<a href="https://github.com/ranbarmaoz/MindDrop-Android"><img src="https://raw.githubusercontent.com/ranbarmaoz/MindDrop-Android/main/docs/assets/minddrop-banner.svg" alt="MindDrop" width="100%"></a>
+<a href="https://ranbarmaoz.github.io/projects/minddrop.html"><img src="https://ranbarmaoz.github.io/projects/assets/minddrop-banner.svg" alt="MindDrop" width="100%"></a>
 
 Natural-language task capture, native Android alarms and local-first task management. Engineering challenges include reliable scheduling, Hebrew language processing, offline behaviour and user-controlled synchronization.
 
 **Stack:** Kotlin · Java · Android
 
-[Source code and technical documentation](https://github.com/ranbarmaoz/MindDrop-Android) · [Project page](https://ranbarmaoz.github.io/projects/minddrop.html) · [Android beta](https://is.gd/minddrop)
+[Project page](https://ranbarmaoz.github.io/projects/minddrop.html) · [Download the Android beta](https://is.gd/minddrop) · Source code is private.
 
 ### 02 / ClassRadar — Predictive Educational Intelligence
 
@@ -38,7 +38,7 @@ A Hebrew-first web application for planning short outdoor activities, combining 
 
 **Stack:** TypeScript · Weather APIs · Supabase · Server-side functions · Web Push
 
-[Live application](https://tipatmazal.pages.dev/) · [Source code](https://github.com/ranbarmaoz/TipatMazal) · [Project page](https://ranbarmaoz.github.io/projects/tipatmazal.html)
+[Live application](https://tipatmazal.pages.dev/) · [Project page](https://ranbarmaoz.github.io/projects/tipatmazal.html) · Source code is private.
 
 ### 04 / MyTzadik — Location-based web app (team project)
 
